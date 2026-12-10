@@ -17,7 +17,7 @@ def run_pipeline(data):
         return {"status": "error", "log": log}
 if __name__ == "__main__":
     from adapter import scenario_to_input
-    from data import get_sample_scenarios
+    from climateguard.data import get_sample_scenarios
     for key, scenario in get_sample_scenarios().items():
         result = run_pipeline(scenario_to_input(scenario))
         if result["status"] == "ok":

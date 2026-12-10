@@ -1,4 +1,4 @@
-google-gemini
+google-genai
 python-dotenv
 pandas
 streamlit
